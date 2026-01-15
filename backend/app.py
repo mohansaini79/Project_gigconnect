@@ -1,8 +1,5 @@
 
-give backend python code in one app.py according this frontend codes.
 
-2 attachments
-python
 from bson import ObjectId
 import os
 from datetime import datetime
